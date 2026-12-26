@@ -20,3 +20,12 @@ What we chose, why, and what we rejected. Newest at the bottom.
 - **Rejected:** a shared layout and CSS file (nothing to share yet), and
   Astro's starter template (adds files we don't need yet).
 - **Revisit when:** a second page needs the same design.
+
+## 3. Search engines may list the site
+
+- **Chose:** no `noindex` tag, so search engines are allowed to list the
+  page.
+- **Why:** the blog is public, and being found through search is fine even
+  while it is small.
+- **Rejected:** adding `noindex` until there are posts, which was the
+  original plan.
