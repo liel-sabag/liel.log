@@ -29,3 +29,20 @@ What we chose, why, and what we rejected. Newest at the bottom.
   while it is small.
 - **Rejected:** adding `noindex` until there are posts, which was the
   original plan.
+
+## 4. Publish with Astro's official GitHub action
+
+- **Chose:** a GitHub Actions workflow that uses `withastro/action` to
+  build the site and `actions/deploy-pages` to publish it.
+- **Why:** the workflow stays short, the Astro team maintains the build
+  step, and the live site always matches `main`.
+- **Rejected:** writing every build step ourselves (more to maintain), and
+  building on a personal computer (easy to forget, can differ from `main`).
+
+## 5. The address is liel-sabag.github.io/liel.log/
+
+- **Chose:** the free address GitHub gives a repo named `liel.log`.
+- **Why:** it costs nothing and keeps the repo name.
+- **Cost:** internal links must include `/liel.log/`.
+- **Rejected:** renaming the repo to get a shorter address, and buying a
+  domain (yearly fee; can still be added later).
